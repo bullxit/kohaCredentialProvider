@@ -1,0 +1,36 @@
+HKCR
+{
+	NoRemove CLSID
+	{
+		ForceRemove {64890C3F-0298-4CF5-95A5-FF49CAE38D91} = s 'Koha Credential Provider'
+		{
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+		}
+	}
+}
+
+HKLM
+{
+	NoRemove SOFTWARE
+	{
+		NoRemove Microsoft
+		{
+			NoRemove Windows
+			{
+				NoRemove CurrentVersion
+				{
+					NoRemove Authentication
+					{
+						NoRemove 'Credential Providers'
+						{
+							ForceRemove {64890C3F-0298-4CF5-95A5-FF49CAE38D91} = s 'Koha Credential Provider'
+						}
+					}
+				}
+			}
+		}
+	}
+}

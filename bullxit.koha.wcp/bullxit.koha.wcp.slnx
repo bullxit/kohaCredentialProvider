@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="bullxit.koha.wcp/bullxit.koha.wcp.vcxproj" Id="8583edfe-94cb-4e8b-996e-68d8fe1898c6" />
+</Solution>
